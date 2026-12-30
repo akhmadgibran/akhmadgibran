@@ -10,14 +10,12 @@
 
 # Hi there, I'm Nabil 👋
 
-I am a **Backend Developer** with a strong focus on **DevOps**, based in Indonesia. I specialize in building scalable, structured, and efficient infrastructure, always striving to write clean code that follows industry best practices. 
+I am a **Software Engineer**, based in Indonesia. I specialize in building scalable, structured, and efficient infrastructure, always striving to write clean code that follows industry best practices. 
 
 When I'm not coding, I love exploring new technologies and honing my skills through various side projects.
 
-### 🛠️ Tech Stack & Tools
-* **Frontend:** React, HTML/CSS, Blade (Laravel)
-* **Backend:** Node.js, Go, PHP (Laravel)
-* **DevOps:** Docker, Podman, Kubernetes, GitHub Actions
+### 🛠️ Tech Stack & Tools ?
+* all depends on the project im working on
 
 ### 📌 A Note on My Repositories
 The majority of my repositories are currently private or self-hosted for security reasons and client confidentiality. To see examples of my work, architecture, and live projects, please visit my portfolio website!
